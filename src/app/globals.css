@@ -92,14 +92,14 @@ button:focus-visible, input:focus-visible, select:focus-visible {
     radial-gradient(circle at 24% 28%, rgb(var(--accent-rgb) / .09), transparent 24%),
     radial-gradient(circle at 76% 68%, rgb(var(--accent-rgb) / .045), transparent 28%);
   filter: blur(18px);
-  animation: ambient-drift 22s ease-in-out infinite alternate;
+  animation: ambient-drift 18s ease-in-out -4s infinite alternate;
 }
 .ambient-backdrop::after {
   opacity: .24;
   background-image: repeating-linear-gradient(118deg, transparent 0 54px, rgb(255 255 255 / .025) 55px, transparent 56px 112px);
   -webkit-mask-image: linear-gradient(to bottom, transparent, black 18%, black 74%, transparent);
   mask-image: linear-gradient(to bottom, transparent, black 18%, black 74%, transparent);
-  animation: ambient-lines 34s linear infinite;
+  animation: ambient-lines 24s linear -7s infinite;
 }
 @keyframes ambient-drift {
   0% { transform: translate3d(-2%, -1%, 0) scale(1); opacity: .72; }
@@ -119,30 +119,30 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   left: -15rem;
   width: 44rem;
   height: 38rem;
-  opacity: .36;
-  background: radial-gradient(ellipse, rgb(var(--accent-rgb) / .14), transparent 68%);
+  opacity: .42;
+  background: radial-gradient(ellipse, rgb(var(--accent-rgb) / .17), transparent 68%);
   filter: blur(34px);
-  animation: ambient-light-a 24s ease-in-out infinite alternate;
+  animation: ambient-light-a 20s ease-in-out -6s infinite alternate;
 }
 .ambient-light-b {
   top: 24%;
   right: -18rem;
   width: 48rem;
   height: 42rem;
-  opacity: .28;
-  background: radial-gradient(ellipse, rgb(var(--ambient-secondary) / .2), transparent 69%);
+  opacity: .34;
+  background: radial-gradient(ellipse, rgb(var(--ambient-secondary) / .24), transparent 69%);
   filter: blur(44px);
-  animation: ambient-light-b 29s ease-in-out infinite alternate;
+  animation: ambient-light-b 24s ease-in-out -13s infinite alternate;
 }
 .ambient-light-c {
   bottom: -19rem;
   left: 30%;
   width: 38rem;
   height: 34rem;
-  opacity: .2;
-  background: radial-gradient(ellipse, rgb(var(--accent-rgb) / .105), transparent 70%);
+  opacity: .25;
+  background: radial-gradient(ellipse, rgb(var(--accent-rgb) / .13), transparent 70%);
   filter: blur(40px);
-  animation: ambient-light-c 19s ease-in-out infinite alternate;
+  animation: ambient-light-c 18s ease-in-out -9s infinite alternate;
 }
 @keyframes ambient-light-a {
   from { transform: translate3d(-4vw, -2vh, 0) scale(.96); opacity: .26; }
@@ -170,23 +170,26 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   transform: rotate(-18deg);
   will-change: transform, opacity;
 }
-.moving-beams i:nth-child(1) { top: 18%; animation: beam-pass-one 18s 1s ease-in-out infinite; }
-.moving-beams i:nth-child(2) { top: 52%; width: 38vw; animation: beam-pass-two 24s 8s ease-in-out infinite; }
-.moving-beams i:nth-child(3) { top: 82%; width: 32vw; animation: beam-pass-three 29s 15s ease-in-out infinite; }
+.moving-beams i:nth-child(1) { top: 18%; animation: beam-pass-one 10s -2s linear infinite; }
+.moving-beams i:nth-child(2) { top: 52%; width: 38vw; animation: beam-pass-two 12s -7s linear infinite; }
+.moving-beams i:nth-child(3) { top: 82%; width: 32vw; animation: beam-pass-three 15s -11s linear infinite; }
 @keyframes beam-pass-one {
-  0%, 12% { opacity: 0; transform: translate3d(0, 0, 0) rotate(-18deg); }
-  25%, 44% { opacity: .6; }
-  58%, 100% { opacity: 0; transform: translate3d(150vw, -12vh, 0) rotate(-18deg); }
+  0% { opacity: 0; transform: translate3d(-8vw, 0, 0) rotate(-18deg); }
+  12% { opacity: .22; }
+  25%, 68% { opacity: .72; }
+  88%, 100% { opacity: 0; transform: translate3d(158vw, -12vh, 0) rotate(-18deg); }
 }
 @keyframes beam-pass-two {
-  0%, 22% { opacity: 0; transform: translate3d(0, 0, 0) rotate(-14deg); }
-  34%, 52% { opacity: .42; }
-  68%, 100% { opacity: 0; transform: translate3d(154vw, -8vh, 0) rotate(-14deg); }
+  0% { opacity: 0; transform: translate3d(-10vw, 0, 0) rotate(-14deg); }
+  14% { opacity: .18; }
+  28%, 66% { opacity: .55; }
+  88%, 100% { opacity: 0; transform: translate3d(160vw, -8vh, 0) rotate(-14deg); }
 }
 @keyframes beam-pass-three {
-  0%, 28% { opacity: 0; transform: translate3d(0, 0, 0) rotate(-21deg); }
-  40%, 56% { opacity: .36; }
-  72%, 100% { opacity: 0; transform: translate3d(156vw, -15vh, 0) rotate(-21deg); }
+  0% { opacity: 0; transform: translate3d(-12vw, 0, 0) rotate(-21deg); }
+  15% { opacity: .15; }
+  30%, 65% { opacity: .46; }
+  88%, 100% { opacity: 0; transform: translate3d(162vw, -15vh, 0) rotate(-21deg); }
 }
 .route-lines {
   z-index: 1;
@@ -201,7 +204,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   transform: rotate(-16deg);
   -webkit-mask-image: linear-gradient(110deg, transparent 4%, black 28%, black 72%, transparent 96%);
   mask-image: linear-gradient(110deg, transparent 4%, black 28%, black 72%, transparent 96%);
-  animation: route-drift 27s ease-in-out infinite alternate;
+  animation: route-drift 22s ease-in-out -8s infinite alternate;
 }
 .route-lines::before,
 .route-lines::after {
@@ -220,7 +223,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   border-radius: 50%;
   background: var(--accent);
   box-shadow: 0 0 10px rgb(var(--accent-rgb) / .8), 0 0 0 3px rgb(var(--accent-rgb) / .08);
-  animation: route-node-travel 16s ease-in-out infinite;
+  animation: route-node-travel 10s linear -3s infinite;
 }
 @keyframes route-drift {
   from { transform: translate3d(2%, -2%, 0) rotate(-16deg); opacity: .13; }
@@ -244,7 +247,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
   transform: rotate(-13deg) skewX(-18deg);
   -webkit-mask-image: linear-gradient(90deg, transparent, black 16%, black 74%, transparent);
   mask-image: linear-gradient(90deg, transparent, black 16%, black 74%, transparent);
-  animation: road-flow 18s linear infinite;
+  animation: road-flow 9s linear -2s infinite;
   will-change: transform, opacity;
 }
 @keyframes road-flow {
@@ -268,7 +271,7 @@ button:focus-visible, input:focus-visible, select:focus-visible {
     radial-gradient(circle at 56% 55%, rgb(var(--accent-rgb) / .25) 0 1px, transparent 2px),
     radial-gradient(circle at 27% 43%, rgb(255 255 255 / .16) 0 1px, transparent 2px);
   filter: blur(.15px);
-  animation: particle-float 21s ease-in-out infinite alternate;
+  animation: particle-float 16s ease-in-out -5s infinite alternate;
   will-change: transform, opacity;
 }
 @keyframes particle-float {
@@ -455,11 +458,19 @@ legend { width: 100%; margin-bottom: 12px; padding-bottom: 9px; border-bottom: 1
   .header-badge { display: none; }
   .ambient-light-c,
   .moving-beams i:nth-child(n+2),
-  .route-lines,
-  .road-dashes { display: none; }
+  .route-lines { display: none; }
   .ambient-light-a { width: 30rem; height: 28rem; opacity: .25; }
   .ambient-light-b { width: 32rem; height: 30rem; opacity: .2; }
   .moving-beams { opacity: .34; }
+  .road-dashes {
+    left: -28%;
+    bottom: 5%;
+    width: 128%;
+    height: 38px;
+    opacity: .08;
+    background: repeating-linear-gradient(90deg, transparent 0 46px, rgb(var(--accent-rgb) / .7) 47px 67px, transparent 68px 108px);
+    animation-duration: 11s;
+  }
   .light-particles {
     opacity: .26;
     background-image:
