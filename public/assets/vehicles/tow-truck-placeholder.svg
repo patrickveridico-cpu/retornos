@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" role="img" aria-label="Placeholder técnico de veículo">
+  <defs>
+    <linearGradient id="body" x1="0" x2="1"><stop stop-color="#f5c518"/><stop offset="1" stop-color="#c99700"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="15"/></filter>
+  </defs>
+  <ellipse cx="510" cy="414" rx="410" ry="35" fill="#000" opacity=".45" filter="url(#shadow)"/>
+  <path d="M95 282h405l126-143h183l100 137v99H95z" fill="url(#body)"/>
+  <path d="M610 168h177l76 108H515z" fill="#242a31"/>
+  <path d="M642 185h128l54 76H575z" fill="#8aa7b8" opacity=".72"/>
+  <path d="M80 250h466l-50 65H80z" fill="#d8dce0"/>
+  <path d="M80 315h424v60H80z" fill="#3a4048"/>
+  <rect x="109" y="275" width="330" height="15" rx="7" fill="#f5c518"/>
+  <circle cx="250" cy="382" r="70" fill="#121519" stroke="#363d45" stroke-width="20"/>
+  <circle cx="250" cy="382" r="28" fill="#aab0b8"/>
+  <circle cx="760" cy="382" r="70" fill="#121519" stroke="#363d45" stroke-width="20"/>
+  <circle cx="760" cy="382" r="28" fill="#aab0b8"/>
+  <rect x="817" y="299" width="93" height="47" rx="8" fill="#161a1f"/>
+  <rect x="851" y="307" width="41" height="16" rx="6" fill="#fff2ad"/>
+  <text x="580" y="325" font-family="Arial,sans-serif" font-size="35" font-weight="900" fill="#101317">RESGATE 116</text>
+</svg>

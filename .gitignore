@@ -1,0 +1,47 @@
+# Dependencies
+/node_modules/
+/.pnp/
+.pnp.*
+
+# Next.js and production output
+/.next/
+/out/
+/build/
+/.vercel/
+
+# Tests and coverage
+/coverage/
+
+# Environment files (keep the public template if one is added later)
+.env
+.env.local
+.env.*.local
+.env*
+!.env.example
+
+# Logs and debug output
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tool caches and generated TypeScript files
+/.cache/
+/.turbo/
+.eslintcache
+*.tsbuildinfo
+next-env.d.ts
+
+# Local editor and agent state
+/.vscode/
+/.idea/
+/.codex/
+/.agents/
+*.swp
+*.swo
+
+# OS metadata and local certificates
+.DS_Store
+Thumbs.db
+*.pem

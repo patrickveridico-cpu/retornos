@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" role="img" aria-label="Resgate 116 placeholder">
+  <rect width="420" height="180" rx="28" fill="#101317" stroke="#f5c518" stroke-width="6"/>
+  <path d="M52 128V50h58c30 0 47 13 47 37 0 17-9 28-26 34l30 7-6 20-58-18v-22h13c16 0 23-6 23-18 0-11-8-16-24-16H79v54z" fill="#f5c518"/>
+  <text x="180" y="105" font-family="Arial,sans-serif" font-size="62" font-weight="900" fill="#fff">116</text>
+  <text x="180" y="137" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="5" fill="#f5c518">RESGATE</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".12">
+    <path stroke-width="7" d="M-40 250 420 128M-70 305 316 201M690 118 1120 18M742 165 1096 82M-30 925 390 824M678 1014 1110 902M-60 1580 450 1432M560 1835 1130 1644"/>
+    <path stroke-width="2" d="M90 382 470 278M604 330 1010 220M18 1120 472 1002M520 1312 1044 1168M62 1760 544 1620"/>
+  </g>
+  <g fill="#f6c515" opacity=".28">
+    <circle cx="30" cy="170" r="5"/><circle cx="51" cy="154" r="3"/><circle cx="74" cy="186" r="7"/><circle cx="102" cy="144" r="3"/>
+    <circle cx="982" cy="448" r="5"/><circle cx="1020" cy="427" r="3"/><circle cx="1044" cy="474" r="8"/>
+    <circle cx="46" cy="1048" r="6"/><circle cx="78" cy="1026" r="3"/><circle cx="112" cy="1064" r="4"/>
+    <circle cx="936" cy="1500" r="7"/><circle cx="974" cy="1468" r="4"/><circle cx="1028" cy="1532" r="6"/>
+    <circle cx="58" cy="1818" r="4"/><circle cx="92" cy="1790" r="7"/><circle cx="126" cy="1832" r="3"/>
+  </g>
+  <g fill="#000" opacity=".32">
+    <path d="m0 510 340-92 82 18L0 590zm1080 602-390 104-112-14 502-146zM0 1462l476-132 96 28L0 1536z"/>
+  </g>
+</svg>

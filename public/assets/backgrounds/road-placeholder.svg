@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" role="img" aria-label="Fundo provisório de estrada">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#344758"/><stop offset=".52" stop-color="#17222c"/><stop offset="1" stop-color="#080b0e"/></linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#282e34"/><stop offset="1" stop-color="#101317"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#f5c518" stop-opacity=".3"/><stop offset="1" stop-color="#f5c518" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#sky)"/>
+  <circle cx="820" cy="350" r="430" fill="url(#glow)"/>
+  <path d="M0 780L190 610l175 110 170-215 168 181 160-125 217 226v385H0z" fill="#172027" opacity=".9"/>
+  <path d="M0 1000L300 850l170 80 265-160 345 190v320H0z" fill="#10161b"/>
+  <path d="M350 1920L468 1020h144l172 900z" fill="url(#road)"/>
+  <path d="M526 1920l23-900h28l37 900z" fill="#f5c518" opacity=".62"/>
+  <path d="M0 1290h1080v630H0z" fill="#07090b" opacity=".28"/>
+</svg>
